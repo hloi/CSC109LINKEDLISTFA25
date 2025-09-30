@@ -1,0 +1,38 @@
+[
+{
+  "directory": "D:/Fall25/CSC109/ch08/linkedlist/build/debug",
+  "command": "C:\\Strawberry\\c\\bin\\c++.exe  @CMakeFiles/unittest.dir/includes_CXX.rsp -g -std=gnu++11 -o CMakeFiles\\unittest.dir\\runner.cpp.obj -c D:\\Fall25\\CSC109\\ch08\\linkedlist\\build\\debug\\runner.cpp",
+  "file": "D:/Fall25/CSC109/ch08/linkedlist/build/debug/runner.cpp",
+  "output": "CMakeFiles/unittest.dir/runner.cpp.obj"
+},
+{
+  "directory": "D:/Fall25/CSC109/ch08/linkedlist/build/debug",
+  "command": "C:\\Strawberry\\c\\bin\\c++.exe  @CMakeFiles/unittest.dir/includes_CXX.rsp -g -std=gnu++11 -o CMakeFiles\\unittest.dir\\IntNode.cpp.obj -c D:\\Fall25\\CSC109\\ch08\\linkedlist\\IntNode.cpp",
+  "file": "D:/Fall25/CSC109/ch08/linkedlist/IntNode.cpp",
+  "output": "CMakeFiles/unittest.dir/IntNode.cpp.obj"
+},
+{
+  "directory": "D:/Fall25/CSC109/ch08/linkedlist/build/debug",
+  "command": "C:\\Strawberry\\c\\bin\\c++.exe  @CMakeFiles/unittest.dir/includes_CXX.rsp -g -std=gnu++11 -o CMakeFiles\\unittest.dir\\IntList.cpp.obj -c D:\\Fall25\\CSC109\\ch08\\linkedlist\\IntList.cpp",
+  "file": "D:/Fall25/CSC109/ch08/linkedlist/IntList.cpp",
+  "output": "CMakeFiles/unittest.dir/IntList.cpp.obj"
+},
+{
+  "directory": "D:/Fall25/CSC109/ch08/linkedlist/build/debug",
+  "command": "C:\\Strawberry\\c\\bin\\c++.exe  @CMakeFiles/CSC109PROJECT.dir/includes_CXX.rsp -g -std=gnu++11 -o CMakeFiles\\CSC109PROJECT.dir\\runner.cpp.obj -c D:\\Fall25\\CSC109\\ch08\\linkedlist\\build\\debug\\runner.cpp",
+  "file": "D:/Fall25/CSC109/ch08/linkedlist/build/debug/runner.cpp",
+  "output": "CMakeFiles/CSC109PROJECT.dir/runner.cpp.obj"
+},
+{
+  "directory": "D:/Fall25/CSC109/ch08/linkedlist/build/debug",
+  "command": "C:\\Strawberry\\c\\bin\\c++.exe  @CMakeFiles/CSC109PROJECT.dir/includes_CXX.rsp -g -std=gnu++11 -o CMakeFiles\\CSC109PROJECT.dir\\IntNode.cpp.obj -c D:\\Fall25\\CSC109\\ch08\\linkedlist\\IntNode.cpp",
+  "file": "D:/Fall25/CSC109/ch08/linkedlist/IntNode.cpp",
+  "output": "CMakeFiles/CSC109PROJECT.dir/IntNode.cpp.obj"
+},
+{
+  "directory": "D:/Fall25/CSC109/ch08/linkedlist/build/debug",
+  "command": "C:\\Strawberry\\c\\bin\\c++.exe  @CMakeFiles/CSC109PROJECT.dir/includes_CXX.rsp -g -std=gnu++11 -o CMakeFiles\\CSC109PROJECT.dir\\IntList.cpp.obj -c D:\\Fall25\\CSC109\\ch08\\linkedlist\\IntList.cpp",
+  "file": "D:/Fall25/CSC109/ch08/linkedlist/IntList.cpp",
+  "output": "CMakeFiles/CSC109PROJECT.dir/IntList.cpp.obj"
+}
+]

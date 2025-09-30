@@ -1,0 +1,5 @@
+D:/Fall25/CSC109/ch08/linkedlist/build/debug/CMakeFiles/unittest.dir
+D:/Fall25/CSC109/ch08/linkedlist/build/debug/CMakeFiles/CSC109PROJECT.dir
+D:/Fall25/CSC109/ch08/linkedlist/build/debug/CMakeFiles/test.dir
+D:/Fall25/CSC109/ch08/linkedlist/build/debug/CMakeFiles/edit_cache.dir
+D:/Fall25/CSC109/ch08/linkedlist/build/debug/CMakeFiles/rebuild_cache.dir
